@@ -25,7 +25,7 @@ const {
   sendUserMFA,
   resendUserMFA,
   verifyUserMFA,
-} = require("../controllers/AuthController");
+} = require("../controllers/authController");
 
 const {
   refreshToken,
